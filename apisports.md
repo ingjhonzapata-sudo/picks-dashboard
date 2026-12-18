@@ -1,13 +1,10 @@
-# API-Sports · 2026-12-17 18:38 (hora Colombia)
-Franja: 2026-12-17 23:00 a 2026-12-18 09:00
+# API-Sports · 2026-12-18 04:28 (hora Colombia)
+Franja: 2026-12-18 09:00 a 2026-12-18 13:00
 
 Ningún partido de las ligas configuradas en esta franja.
 ## Avisos
-- futbol: /fixtures → {"access": "Your account is suspended, check on https://dashboard.api-football.com."} (repetido de una corrida anterior)
 - futbol: /fixtures → {"access": "Your account is suspended, check on https://dashboard.api-football.com."}
-- baloncesto: /games → {"access": "Your account is suspended, check on https://dashboard.api-football.com."} (repetido de una corrida anterior)
 - baloncesto: /games → {"access": "Your account is suspended, check on https://dashboard.api-football.com."}
-- nfl: /games → {"access": "Your account is suspended, check on https://dashboard.api-football.com."} (repetido de una corrida anterior)
 - nfl: /games → {"access": "Your account is suspended, check on https://dashboard.api-football.com."}
 
 Consultas usadas en esta corrida: futbol 1, baloncesto 1, nfl 1 · quedan hoy: futbol 99, baloncesto 99, nfl 99
