@@ -1,5 +1,5 @@
-# API-Sports · 2026-12-22 05:03 (hora Colombia)
-Franja: 2026-12-22 09:00 a 2026-12-22 13:00
+# API-Sports · 2026-12-22 14:19 (hora Colombia)
+Franja: 2026-12-22 17:00 a 2026-12-22 23:00
 
 Ningún partido de las ligas configuradas en esta franja.
 ## Avisos
