@@ -1,5 +1,5 @@
-# API-Sports · 2027-01-02 05:13 (hora Colombia)
-Franja: 2027-01-02 09:00 a 2027-01-02 13:00
+# API-Sports · 2027-01-02 13:23 (hora Colombia)
+Franja: 2027-01-02 17:00 a 2027-01-02 23:00
 
 Ningún partido de las ligas configuradas en esta franja.
 ## Avisos
